@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+gunicorn==23.0.0
+
+numpy<2
+
+transformers==4.38.2
+safetensors==0.4.2
+
+datasets==2.19.1
+scikit-learn==1.5.1
+pandas==2.2.2
+sentencepiece==0.2.0
+accelerate==0.30.1
